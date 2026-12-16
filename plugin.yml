@@ -1,0 +1,19 @@
+name: CustomCreations
+version: '1.0.0'
+main: dev.customcreations.CustomCreationsPlugin
+api-version: '26.3'
+description: Epees, sapin, cadeaux, arbres, buisson et pingouin Blockbench (Java + Geyser)
+loadbefore: [Geyser-Spigot]
+softdepend: [floodgate]
+commands:
+  cc:
+    description: Gestion des creations personnalisees
+    usage: /cc <give|list|pack|reload>
+    aliases: [customcreations]
+permissions:
+  customcreations.admin:
+    description: Commandes + casser les creations des autres
+    default: op
+  customcreations.place:
+    description: Poser sapin, cadeaux, arbres, buisson, pingouin
+    default: true

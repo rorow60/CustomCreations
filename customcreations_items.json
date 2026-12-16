@@ -1,0 +1,116 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:netherite_sword": [
+      {
+        "type": "definition",
+        "model": "customcreations:forgotten_hero_sword",
+        "bedrock_identifier": "customcreations:forgotten_hero_sword",
+        "display_name": "Sword of the Forgotten Hero",
+        "bedrock_options": {
+          "icon": "customcreations.forgotten_hero_sword",
+          "creative_category": "items",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:dreaded_blade",
+        "bedrock_identifier": "customcreations:dreaded_blade",
+        "display_name": "Dreaded Blade",
+        "bedrock_options": {
+          "icon": "customcreations.dreaded_blade",
+          "creative_category": "items",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "definition",
+        "model": "customcreations:christmas_tree",
+        "bedrock_identifier": "customcreations:christmas_tree",
+        "display_name": "Christmas Tree",
+        "bedrock_options": {
+          "icon": "customcreations.christmas_tree",
+          "creative_category": "items",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:christmas_presents",
+        "bedrock_identifier": "customcreations:christmas_presents",
+        "display_name": "Christmas Presents",
+        "bedrock_options": {
+          "icon": "customcreations.christmas_presents",
+          "creative_category": "items",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush",
+        "bedrock_identifier": "customcreations:berry_bush",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "creative_category": "items",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree",
+        "bedrock_identifier": "customcreations:apple_oak_tree",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "creative_category": "items",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet",
+        "bedrock_identifier": "customcreations:penguin_pet",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "creative_category": "items",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      }
+    ]
+  }
+}

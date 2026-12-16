@@ -1,0 +1,26 @@
+# --- Resource pack Java ------------------------------------------------------
+resource-pack:
+  # none      : ne rien envoyer (tu geres le pack toi-meme, ex. server.properties)
+  # self-host : le plugin sert le zip via un mini serveur HTTP (port ouvert requis)
+  # external  : tu heberges customcreations-java.zip et tu donnes l'URL directe
+  mode: none
+  url: ""
+  self-host:
+    port: 8163
+    public-host: ""        # IP ou domaine public du serveur
+  sha1: ""                 # optionnel (calcule automatiquement depuis le zip embarque)
+  force: false
+  prompt: "Modeles personnalises (sapin, epees, pingouin...)"
+
+# --- Geyser -----------------------------------------------------------------
+geyser:
+  # Copie le pack Bedrock + les mappings v2 dans plugins/Geyser-Spigot/ au demarrage.
+  # (Geyser lit ces fichiers au demarrage : redemarre le serveur apres un changement.)
+  export: true
+
+# --- Gameplay ----------------------------------------------------------------
+placement:
+  allow-anyone-to-break: false   # sinon : proprietaire ou permission customcreations.admin
+pets:
+  follow-stop-distance: 2.5
+  teleport-distance: 24
